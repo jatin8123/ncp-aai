@@ -1,3 +1,5 @@
+https://skilleo.org/player/agentic-ai-llms-nvidia-certified-professional-with-hands-on-labs#courses
+
 # Lab Resources
 
 This directory contains all lab resources for the Agentic AI course. Download this folder to run the labs.
